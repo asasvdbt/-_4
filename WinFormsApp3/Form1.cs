@@ -32,6 +32,7 @@ namespace WinFormsApp3 // Цуканов Фёдор Андреевич
         private void label1_Click(object sender, EventArgs e)
         {
 
+
         }
 
         private void textBox1_TextChanged(object sender, EventArgs e)
